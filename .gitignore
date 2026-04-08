@@ -1,0 +1,22 @@
+# ビルド生成物（コミット不要）
+/build/
+/app/build/
+
+# Android Studio / IntelliJ の設定ファイル
+/.idea/
+*.iml
+*.iws
+*.ipr
+
+# Gradle キャッシュ
+.gradle/
+gradle-app.setting
+
+# ローカル環境依存のファイル（PCごとに異なるため除外）
+local.properties
+
+# macOS のシステムファイル
+.DS_Store
+
+# Windows のシステムファイル
+Thumbs.db

@@ -1,0 +1,11 @@
+# 改行コードの統一設定
+# Windows でチェックアウトしても gradlew が壊れないようにする
+
+* text=auto
+
+# シェルスクリプトは LF のまま維持（Windows でも変換しない）
+gradlew text eol=lf
+*.sh    text eol=lf
+
+# Windows バッチファイルは CRLF
+*.bat   text eol=crlf
